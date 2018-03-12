@@ -6,4 +6,5 @@
 6. Revisit campaign macro.  Test and verify it still works alright.
 7. Revisit inventory macro.  Test and verify.
 8. Customizable LoH macro.
-9. More cool macro stuff.
+9. Memu support
+10. More cool macro stuff.
