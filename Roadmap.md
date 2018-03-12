@@ -8,3 +8,4 @@
 8. Revisit inventory macro.  Test and verify.
 9. Customizable LoH macro.
 10. More cool macro stuff.
+11. Webhooks?  Might be nice if we could push updates to the KR Discord "Macro" channel.
